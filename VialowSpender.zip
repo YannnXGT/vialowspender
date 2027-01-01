@@ -1,1 +1,14 @@
-
+VialowSpender/
+├── build.gradle
+├── settings.gradle
+├── gradle.properties
+└── src/main/
+    ├── java/com/vialowspender/
+    │   ├── VialowSpender.java
+    │   ├── modules/
+    │   │   ├── Module.java
+    │   │   ├── ModuleManager.java
+    │   │   └── Category.java
+    │   ├── gui/ClickGUI.java
+    │   └── config/ConfigManager.java
+    └── resources/fabric.mod.json
